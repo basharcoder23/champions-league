@@ -1,0 +1,100 @@
+:root {
+    /* Primary */
+    --primary-100: #E6EAFF;
+    --primary-200: #B3C1FE;
+    --primary-300: #8198FE;
+    --primary-400: #355AFD;
+    --primary-500: #0231FD;
+    --primary-600: #0227CA;
+    --primary-700: #011D98;
+    --primary-800: #011465;
+    --primary-900: #000A33;
+    --primary-1000: #000519;
+
+    /* Secondary */
+    --secondary-100: #E5FDFF;
+    --secondary-200: #B3FAFF;
+    --secondary-300: #66F5FF;
+    --secondary-400: #33F1FF;
+    --secondary-500: #00EEFF;
+    --secondary-600: #00BECC;
+    --secondary-700: #008F99;
+    --secondary-800: #005F66;
+    --secondary-900: #003033;
+    --secondary-1000: #00181A;
+
+    /* Natural */
+    --natural-100: #F9FAFA;
+    --natural-200: #F1F2F4;
+    --natural-300: #E3E5E8;
+    --natural-400: #C7CBD1;
+    --natural-500: #ABB1BA;
+    --natural-600: #8F97A3;
+    --natural-700: #737D8C;
+    --natural-800: #505862;
+    --natural-900: #2E3238;
+    --natural-1000: #17191C;
+
+    /* Success */
+    --success-100: #EDF8EC;
+    --success-200: #CAEAC7;
+    --success-300: #94D68F;
+    --success-400: #71C86A;
+    --success-500: #4DBA45;
+    --success-600: #3E9537;
+    --success-700: #2E7029;
+    --success-800: #1F4A1C;
+    --success-900: #0F250E;
+    --success-1000: #081307;
+
+
+    /* Warning  */
+    --warning-100: #FFF2E5;
+    --warning-200: #FFD9B2;
+    --warning-300: #FFB266;
+    --warning-400: #FF9933;
+    --warning-500: #FF7F00;
+    --warning-600: #CC6600;
+    --warning-700: #994D00;
+    --warning-800: #663300;
+    --warning-900: #331A00;
+    --warning-1000: #190D00;
+
+
+    /* Caution */
+    --warning-yellow-100: #FFFBE5;
+    --warning-yellow-200: #FFF3B3;
+    --warning-yellow-300: #FFE766;
+    --warning-yellow-400: #FFE033;
+    --warning-yellow-500: #FFD800;
+    --warning-yellow-600: #CCAD00;
+    --warning-yellow-700: #998100;
+    --warning-yellow-800: #665600;
+    --warning-yellow-900: #332B00;
+    --warning-yellow-1000: #0F0D00;
+
+
+    /* Error */
+    --error-100: #FFE5E5;
+    --error-200: #FFB2B2;
+    --error-300: #FF6666;
+    --error-400: #FF3333;
+    --error-500: #FF0000;
+    --error-600: #CC0000;
+    --error-700: #990000;
+    --error-800: #660000;
+    --error-900: #330000;
+    --error-1000: #190000;
+
+    /* Info */
+    --info-100: #E5F6FF;
+    --info-200: #B2E5FF;
+    --info-300: #66CCFF;
+    --info-400: #33BBFF;
+    --info-500: #00AAFF;
+    --info-600: #0088CC;
+    --info-700: #006699;
+    --info-800: #004466;
+    --info-900: #002233;
+    --info-1000: #001119;
+}

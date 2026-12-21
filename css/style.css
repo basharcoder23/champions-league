@@ -1,0 +1,80 @@
+/* TOKENS */
+@import url(./token/primitives.css);
+@import url(./token/semantic-colors.css);
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* --- HEADER --- */
+
+header {
+    background-color: #1e17f7;
+}
+
+header .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+    padding: 24px 128px;
+}
+
+/* logo */
+header .navbar .navbar-logo {
+    height: 50px;
+    width: 50px;
+    margin-right: 0.5rem;
+}
+
+header .navbar .navbar-logo img {
+    width: 100%;
+    height: 100%;
+}
+
+/* links */
+header .navbar .navbar-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+
+    list-style: none;
+}
+
+header .navbar .navbar-links li a {
+    color: #fff;
+    font-size: 1rem;
+}
+
+/* buttons */
+header .navbar .navbar-buttons {
+    margin-left: 0.5rem;
+}
+
+header .navbar .navbar-buttons .btn-login {
+    padding: 12px 24px;
+    border-radius: 1.5rem;
+    font-size: 1rem;
+    color: #22f717;
+    border: 1px solid #22f717;
+    margin-right: 0.1rem;
+}
+
+header .navbar .navbar-buttons .btn-signup {
+    /* background-color: #22f717; */
+    padding: 12px 24px;
+    border-radius: 1.5rem;
+    color: #fff;
+}
