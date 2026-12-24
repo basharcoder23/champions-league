@@ -1,0 +1,102 @@
+:root {
+    /* Primary */
+    --primary-100: #E6EAFF;
+    --primary-200: #B3C1FE;
+    --primary-300: #8198FE;
+    --primary-400: #355AFD;
+    --primary-500: #0231FD;
+    --primary-600: #0227CA;
+    --primary-700: #011D98;
+    --primary-800: #011465;
+    --primary-900: #000A33;
+    --primary-1000: #000519;
+
+    /* Secondary */
+    --secondary-100: #E5FDFF;
+    --secondary-200: #B3FAFF;
+    --secondary-300: #66F5FF;
+    --secondary-400: #33F1FF;
+    --secondary-500: #00EEFF;
+    --secondary-600: #00BECC;
+    --secondary-700: #008F99;
+    --secondary-800: #005F66;
+    --secondary-900: #003033;
+    --secondary-1000: #00181A;
+
+    /* Natural */
+    --natural-100: #F9FAFA;
+    --natural-200: #F1F2F4;
+    --natural-300: #E3E5E8;
+    --natural-400: #C7CBD1;
+    --natural-500: #ABB1BA;
+    --natural-600: #8F97A3;
+    --natural-700: #737D8C;
+    --natural-800: #505862;
+    --natural-900: #2E3238;
+    --natural-1000: #17191C;
+    --natural-white: #ffffff;
+    --natural-black: #000000;
+
+    /* Success */
+    --success-100: #EDF8EC;
+    --success-200: #CAEAC7;
+    --success-300: #94D68F;
+    --success-400: #71C86A;
+    --success-500: #4DBA45;
+    --success-600: #3E9537;
+    --success-700: #2E7029;
+    --success-800: #1F4A1C;
+    --success-900: #0F250E;
+    --success-1000: #081307;
+
+
+    /* Warning  */
+    --warning-100: #FFF2E5;
+    --warning-200: #FFD9B2;
+    --warning-300: #FFB266;
+    --warning-400: #FF9933;
+    --warning-500: #FF7F00;
+    --warning-600: #CC6600;
+    --warning-700: #994D00;
+    --warning-800: #663300;
+    --warning-900: #331A00;
+    --warning-1000: #190D00;
+
+
+    /* Caution */
+    --caution-100: #FFFBE5;
+    --caution-200: #FFF3B3;
+    --caution-300: #FFE766;
+    --caution-400: #FFE033;
+    --caution-500: #FFD800;
+    --caution-600: #CCAD00;
+    --caution-700: #998100;
+    --caution-800: #665600;
+    --caution-900: #332B00;
+    --caution-1000: #0F0D00;
+
+
+    /* Red */
+    --red-100: #FFE5E5;
+    --red-200: #FFB2B2;
+    --red-300: #FF6666;
+    --red-400: #FF3333;
+    --red-500: #FF0000;
+    --red-600: #CC0000;
+    --red-700: #990000;
+    --red-800: #660000;
+    --red-900: #330000;
+    --red-1000: #190000;
+
+    /* Info */
+    --info-100: #E5F6FF;
+    --info-200: #B2E5FF;
+    --info-300: #66CCFF;
+    --info-400: #33BBFF;
+    --info-500: #00AAFF;
+    --info-600: #0088CC;
+    --info-700: #006699;
+    --info-800: #004466;
+    --info-900: #002233;
+    --info-1000: #001119;
+}
