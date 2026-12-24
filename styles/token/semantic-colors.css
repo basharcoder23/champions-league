@@ -1,0 +1,100 @@
+:root {
+
+    /* Text */
+    --txt-primary: var(--primary-1000);
+    --txt-primary-hover: var(--primary-1000);
+    --txt-secondary: var(--secondary-500);
+    --txt-secondary-hover: var(--secondary-500);
+    --txt-inverse: var(--natural-white);
+
+    --txt-btn-primary: var(--natural-white);
+    --txt-btn-primary-hover: var(--natural-white);
+    --txt-btn-secondary: var(--secondary-600);
+    --txt-btn-secondary-hover: var(--natural-black);
+
+    --txt-tab: var(--natural-black);
+    --txt-tab-hover: var(--natural-white);
+    --txt-tab-active: var(--natural-white);
+
+    --txt-inp-placeholder: var(--natural-700);
+    --txt-inp-placeholder-focus: var(--natural-black);
+    --txt-inp-secondary: var(--natural-700);
+    --txt-inp-error: var(--natural-black);
+
+
+
+    /* Background */
+    --bg-primary: var(--natural-200);
+    --bg-secondary: var(--secondary-500);
+    --bg-tertiary: var(--primary-500);
+    --bg-inverse: var(--natural-white);
+    --bg-muted: var(--primary-800);
+    --bg-header: var(--primary-700);
+
+    --bg-btn-primary: var(--primary-500);
+    --bg-btn-primary-hover: var(--primary-600);
+    --bg-btn-secondary: var(--secondary-600);
+    --bg-btn-secondary-hover: var(--secondary-600);
+
+    --bg-tab: var(--primary-100);
+    --bg-tab-hover: var(--primary-600);
+    --bg-tab-active: var(--primary-500);
+
+    --bg-badge-danger: var(--red-500);
+    --bg-badge-success: var(--success-500);
+    --bg-badge-natural: var(--natural-600);
+    --bg-badge-warning: var(--warning-400);
+    --bg-badge-info: var(--info-600);
+
+    --bg-table-cell: var(--primary-600);
+    --bg-table-cell-secondary: var(--primary-700);
+    --bg-table-cell-pts: var(--secondary-600);
+
+    --bg-header-cell: var(--primary-500);
+
+    --bg-match-event-red: var(--red-500);
+    --bg-match-event-yellow: var(--caution-500);
+
+    --bg-match-card-gradient-start: var(--primary-800);
+    --bg-match-card-gradient-end: var(--primary-700);
+    --bg-match-card-footer: var(--primary-700);
+
+    --bg-inp: var(--natural-100);
+    --bg-inp-hover: var(--secondary-200);
+    --bg-inp-focus: var(--secondary-200);
+    --bg-inp-error: var(--red-100);
+
+
+
+    /* Border */
+    --border-primary: var(--natural-300);
+    --border-secondary: var(--natural-400);
+    --border-tertiary: var(--secondary-500);
+
+    --border-btn-secondary: var(--secondary-600);
+    --border-btn-secondary-hover: var(--secondary-600);
+
+
+
+    /* Feedback */
+    --feedback-success: var(--success-500);
+    --feedback-warning: var(--warning-500);
+    --feedback-error: var(--red-500);
+    --feedback-info: var(--info-500);
+
+
+
+    /* Icon */
+    --icon-primary: var(--natural-black);
+    --icon-secondary: var(--natural-500);
+    --icon-inverse: var(--natural-white);
+    
+    --icon-btn-primary: var(--natural-white);
+    --icon-btn-primary-hover: var(--natural-white);
+    --icon-btn-secondary: var(--secondary-600);
+    --icon-btn-secondary-hover: var(--natural-black);
+    
+    --icon-inp-placeholder: var(--natural-700);
+    --icon-inp-placeholder-focus: var(--natural-black);
+    --icon-inp-placeholder-error: var(--natural-black);
+}

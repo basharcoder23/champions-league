@@ -1,0 +1,32 @@
+
+.btn {
+    padding: 12px 24px;
+    border-radius: 1.5rem;
+    font-size: var(--body-medium-semibold-font-size);
+    transition: all 0.3s;
+    cursor: pointer;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-primary {
+    background-color: var(--bg-btn-primary);
+    color: var(--txt-btn-primary);
+}
+
+.btn-secondary {
+    color: var(--txt-btn-secondary);
+    border: 1px solid var(--border-btn-secondary);
+}
+
+.btn-primary:hover {
+    background-color: var(--bg-btn-primary-hover);
+    color: var(--txt-btn-primary-hover);
+}
+
+.btn-secondary:hover {
+    color: var(--txt-btn-secondary-hover);
+    background-color: var(--bg-btn-secondary-hover);
+}
+

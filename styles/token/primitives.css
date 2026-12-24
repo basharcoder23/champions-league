@@ -34,6 +34,8 @@
     --natural-800: #505862;
     --natural-900: #2E3238;
     --natural-1000: #17191C;
+    --natural-white: #ffffff;
+    --natural-black: #000000;
 
     /* Success */
     --success-100: #EDF8EC;
@@ -62,29 +64,29 @@
 
 
     /* Caution */
-    --warning-yellow-100: #FFFBE5;
-    --warning-yellow-200: #FFF3B3;
-    --warning-yellow-300: #FFE766;
-    --warning-yellow-400: #FFE033;
-    --warning-yellow-500: #FFD800;
-    --warning-yellow-600: #CCAD00;
-    --warning-yellow-700: #998100;
-    --warning-yellow-800: #665600;
-    --warning-yellow-900: #332B00;
-    --warning-yellow-1000: #0F0D00;
+    --caution-100: #FFFBE5;
+    --caution-200: #FFF3B3;
+    --caution-300: #FFE766;
+    --caution-400: #FFE033;
+    --caution-500: #FFD800;
+    --caution-600: #CCAD00;
+    --caution-700: #998100;
+    --caution-800: #665600;
+    --caution-900: #332B00;
+    --caution-1000: #0F0D00;
 
 
-    /* Error */
-    --error-100: #FFE5E5;
-    --error-200: #FFB2B2;
-    --error-300: #FF6666;
-    --error-400: #FF3333;
-    --error-500: #FF0000;
-    --error-600: #CC0000;
-    --error-700: #990000;
-    --error-800: #660000;
-    --error-900: #330000;
-    --error-1000: #190000;
+    /* Red */
+    --red-100: #FFE5E5;
+    --red-200: #FFB2B2;
+    --red-300: #FF6666;
+    --red-400: #FF3333;
+    --red-500: #FF0000;
+    --red-600: #CC0000;
+    --red-700: #990000;
+    --red-800: #660000;
+    --red-900: #330000;
+    --red-1000: #190000;
 
     /* Info */
     --info-100: #E5F6FF;
