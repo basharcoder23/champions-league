@@ -3,8 +3,9 @@
     /* Text */
     --txt-primary: var(--primary-1000);
     --txt-primary-hover: var(--primary-1000);
-    --txt-secondary: var(--secondary-500);
-    --txt-secondary-hover: var(--secondary-500);
+    --txt-secondary: var(--natural-600);
+    --txt-tertiary: var(--secondary-500);
+    --txt-tertiary-hover: var(--secondary-500);
     --txt-inverse: var(--natural-white);
 
     --txt-btn-primary: var(--natural-white);

@@ -1,17 +1,17 @@
 
 /* --- HEADER --- */
 
+#header {
+    background-color: var(--bg-header);
+}
+
 .navbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
-
-    background-color: var(--bg-header);
+    
     width: 100%;
-    padding: 24px 128px;
 }
-
-
 
 /* logo */
 .navbar-logo {
@@ -44,7 +44,7 @@
 }
 
 .navbar-links a:hover {
-    color: var(--txt-secondary-hover);
+    color: var(--txt-tertiary-hover);
 }
 
 
