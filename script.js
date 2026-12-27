@@ -1,7 +1,7 @@
 // COMPONENTS
 import "./components/navbar/navbar.js";
 
-// Hero Section Video Function
+// Initialize Hero Background Video
 const initHeroVideo = () => {
 
     const video = document.querySelector("#hero-video");
