@@ -18,9 +18,54 @@
     
 
     <!-- HEADER -->
-    <header id="header"></header>
+    <header id="header">
+
+        <div class="container"></div>
+
+    </header>
+
+    <!-- MAİN --> 
+    <main id="main">
+
+        <!-- HERO -->
+        <section class="hero-section">
+            
+            <video id="hero-video" autoplay muted loop playsinline poster="images/hero-poster.jpg"></video>
+
+            <div class="container">
+
+                <!-- hero title -->
+                <h1 class="hero-subtitle">
+                    WHERE <br> 
+                    <SPAn>LEGENDS</SPAn>
+                    <br> ARE MADE.
+                </h1>
+                
+                <p class="hero-description">
+                    Every match. Every moment. Every goal. 
+                    Follow the road to glory with the latest fixtures,
+                    live action and stories from Europe's elite competition
+                </p>
+
+                <!-- hero buttons -->
+                <div class="hero-buttons">
+
+                    <a href="#" class="btn btn-primary">Explore Matches</a>
+
+                    <a href="#" class="btn btn-secondary">View Standings</a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
     
 
+    <!-- HLS.js CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.7.5/hls.min.js" integrity="sha512-yIIZbz59vZiheRSv2bEhzee8GYuUbqBeb3zgmKDFwY0/MRQzalLo8B6TNR1reJtETDgCjamoz53GpmglnaqM4w==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    
     <!-- JS File -->
     <script type="module" src="./script.js"></script>
 </body>
