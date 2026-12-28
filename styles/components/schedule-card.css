@@ -1,0 +1,116 @@
+
+/* SCHEDULE CARD */
+
+/* Primary */
+
+/* card */
+.schedule-card-primary {
+    display: inline-block;
+    background-color: var(--bg-muted);
+    border-radius: 12px;
+    padding: 12px;
+    min-width: 220px;
+}
+
+/* date */
+.schedule-card-primary time {
+    color: var(--txt-secondary);
+}
+
+/* info */
+.schedule-card-primary .schedule-card-info {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: var(--body-x-small-medium-font-size);
+    font-weight: var(--body-x-small-medium-font-weight);
+    line-height: var(--body-x-small-medium-line-height);
+}
+
+/* name */
+.schedule-card-primary .schedule-card-team-name {
+    color: var(--txt-inverse);
+    font-size: var(--body-x-small-semibold-font-size);
+    font-weight: var(--body-x-small-semibold-font-weight);
+    line-height: var(--body-x-small-semibold-line-height);
+}
+
+/* teams cont */
+.schedule-card-primary .schedule-card-teams {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+/* team */
+.schedule-card-primary .schedule-card-team {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    padding: 1px 0;
+}
+
+/* logo */
+.schedule-card-primary .schedule-card-team-logo {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+}
+
+
+/* Secondary */
+
+/* card */
+.schedule-card-secondary {
+    display: inline-block;
+    background-color: var(--bg-inverse);
+    border-radius: 12px;
+    padding: 12px;
+    min-width: 220px;
+}
+
+/* date */
+.schedule-card-secondary time {
+    color: var(--txt-secondary);
+}
+
+/* info */
+.schedule-card-secondary .schedule-card-info {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: var(--body-x-small-medium-font-size);
+    font-weight: var(--body-x-small-medium-font-weight);
+    line-height: var(--body-x-small-medium-line-height);
+}
+
+/* name */
+.schedule-card-secondary .schedule-card-team-name {
+    color: var(--txt-primary);
+    font-size: var(--body-x-small-semibold-font-size);
+    font-weight: var(--body-x-small-semibold-font-weight);
+    line-height: var(--body-x-small-semibold-line-height);
+}
+
+/* teams cont */
+.schedule-card-secondary .schedule-card-teams {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+/* team */
+.schedule-card-secondary .schedule-card-team {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    padding: 1px 0;
+}
+
+/* logo */
+.schedule-card-secondary .schedule-card-team-logo {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+}
+

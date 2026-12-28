@@ -5,6 +5,8 @@
     border: 1px solid transparent;
     background: none;
     font-size: var(--body-medium-semibold-font-size);
+    font-weight: var(--body-medium-semibold-font-weight);
+    line-height: var(--body-medium-semibold-line-height);
     transition: 
         background-color 0.3s ease,
         color 0.3s ease,

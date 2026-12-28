@@ -10,6 +10,13 @@ a {
     padding-block: 80px;
 }
 
+.title {
+    color: var(--txt-primary);
+    font-size: var(--heading-medium-bold-font-size);
+    font-weight: var(--heading-medium-bold-font-weight);
+    line-height: var(--heading-medium-bold-line-height);
+}
+
 #header .container {
     padding-block: 24px;
 }
