@@ -40,6 +40,8 @@
 .navbar-links a {
     color: var(--txt-inverse);
     font-size: var(--body-medium-medium-font-size);
+    font-weight: var(--body-medium-medium-font-weight);
+    line-height: var(--body-medium-medium-line-height);
     transition: color 0.3s;
 }
 

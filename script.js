@@ -1,5 +1,6 @@
 // COMPONENTS
 import "./components/navbar/navbar.js";
+import "./components/cards/schedule/schedule-card.js";
 
 // Initialize Hero Background Video
 const initHeroVideo = () => {

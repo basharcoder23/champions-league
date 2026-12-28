@@ -32,12 +32,15 @@
             
             <video id="hero-video" autoplay muted loop playsinline poster="images/hero-poster.jpg"></video>
 
+            <!-- Overlay -->
+            <div class="hero-overlay"></div>
+            
             <div class="container">
 
                 <!-- hero title -->
                 <h1 class="hero-subtitle">
                     WHERE <br> 
-                    <SPAn>LEGENDS</SPAn>
+                    <span>LEGENDS</span>
                     <br> ARE MADE.
                 </h1>
                 
@@ -60,11 +63,63 @@
 
         </section>
 
+        <!-- MATCH SCHEDULE -->
+        <section class="schedule-section">
+
+            <div class="container">
+
+                <!-- schedule header -->
+                <div class="schedule-header">
+
+                    <div>
+
+                        <h2 class="title">
+                            Match Schedule
+                        </h2>
+
+                        <p class="schedule-description">
+                            Stay on top of every fixture, live score and final result.
+                        </p>
+
+                    </div>
+
+                    <a href="#" class="btn btn-primary">
+                        View all matches 
+                        <iconify-icon icon="bi:arrow-up-right-circle"></iconify-icon>
+                    </a>
+
+                </div>
+
+                <!-- schedule content -->
+                <div class="schedule-content">
+
+                    <!-- prev btn -->
+                    <button type="button" class="prev-btn" aria-label="Previous matches">
+                        <iconify-icon icon="tabler:chevron-left"></iconify-icon>
+                    </button>
+
+                    <!-- cards -->
+                    <div class="cards"></div>
+
+                    <!-- next btn -->
+                    <button type="button" class="next-btn" aria-label="Next matches">
+                        <iconify-icon icon="tabler:chevron-right"></iconify-icon>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
     </main>
     
 
     <!-- HLS.js CDN -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.7.5/hls.min.js" integrity="sha512-yIIZbz59vZiheRSv2bEhzee8GYuUbqBeb3zgmKDFwY0/MRQzalLo8B6TNR1reJtETDgCjamoz53GpmglnaqM4w==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    
+    <!-- Iconify From Github -->
+    <script src="https://code.iconify.design/iconify-icon/3.0.5/iconify-icon.min.js"></script>
     
     <!-- JS File -->
     <script type="module" src="./script.js"></script>
